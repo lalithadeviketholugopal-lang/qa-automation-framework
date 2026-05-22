@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [QA Automation Suite — Lalitha Devi]" guice-stage="DEVELOPMENT" verbose="0">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="Regression Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.qaframework.tests.DataDrivenLoginTest">
+        <methods>
+          <include name="flushReport"/>
+          <include name="testLoginWithInlineData"/>
+          <include name="tearDown"/>
+          <include name="setUpReport"/>
+          <include name="testLoginWithExcelData"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.qaframework.tests.DataDrivenLoginTest -->
+    </classes>
+  </test> <!-- Regression Tests(failed) -->
+</suite> <!-- Failed suite [QA Automation Suite — Lalitha Devi] -->

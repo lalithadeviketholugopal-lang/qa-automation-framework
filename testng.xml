@@ -1,0 +1,50 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="QA Automation Suite — Lalitha Devi" verbose="1" parallel="false">
+
+    <!-- Smoke Tests -->
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qaframework.tests.LoginTest"/>
+            <class name="com.qaframework.api.UserApiTest"/>
+        </classes>
+    </test>
+
+    <!-- Regression Tests -->
+    <test name="Regression Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qaframework.tests.LoginTest"/>
+            <class name="com.qaframework.api.UserApiTest"/>
+        </classes>
+    </test>
+
+    <!-- Data Driven Tests - separate suite, runs last -->
+    <test name="Data Driven Tests">
+        <classes>
+            <class name="com.qaframework.tests.DataDrivenLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- API Only Tests -->
+    <test name="API Tests">
+        <groups>
+            <run>
+                <include name="api"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qaframework.api.UserApiTest"/>
+        </classes>
+    </test>
+
+</suite>

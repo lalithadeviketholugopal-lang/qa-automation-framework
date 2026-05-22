@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="34" passed="34" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-22T11:40:20 IST" name="QA Automation Suite — Lalitha Devi" finished-at="2026-05-22T11:46:31 IST" duration-ms="371107">
+    <groups>
+      <group name="negative">
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="LoginTest.testInvalidCredentials()[pri:2, instance:com.qaframework.tests.LoginTest@7139992f]" name="testInvalidCredentials" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testEmptyCredentials()[pri:3, instance:com.qaframework.tests.LoginTest@7139992f]" name="testEmptyCredentials" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testWrongPassword()[pri:4, instance:com.qaframework.tests.LoginTest@7139992f]" name="testWrongPassword" class="com.qaframework.tests.LoginTest"/>
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+      </group> <!-- negative -->
+      <group name="regression">
+        <method signature="LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@45d84a20]" name="testValidLogin" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@45d84a20]" name="testLogout" class="com.qaframework.tests.LoginTest"/>
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetPostsByUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetSinglePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetSingleUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testPatchPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testUpdatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@7139992f]" name="testValidLogin" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testInvalidCredentials()[pri:2, instance:com.qaframework.tests.LoginTest@7139992f]" name="testInvalidCredentials" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testEmptyCredentials()[pri:3, instance:com.qaframework.tests.LoginTest@7139992f]" name="testEmptyCredentials" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testWrongPassword()[pri:4, instance:com.qaframework.tests.LoginTest@7139992f]" name="testWrongPassword" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@7139992f]" name="testLogout" class="com.qaframework.tests.LoginTest"/>
+        <method signature="DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" name="testLoginWithExcelData" class="com.qaframework.tests.DataDrivenLoginTest"/>
+        <method signature="DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" name="testLoginWithInlineData" class="com.qaframework.tests.DataDrivenLoginTest"/>
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetPostsByUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetSinglePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetSingleUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testPatchPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testUpdatePost" class="com.qaframework.api.UserApiTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="UserApiTest.testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testCreatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testDeletePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testGetPosts" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testGetUsers" class="com.qaframework.api.UserApiTest"/>
+        <method signature="LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@45d84a20]" name="testValidLogin" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@45d84a20]" name="testLogout" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@7139992f]" name="testValidLogin" class="com.qaframework.tests.LoginTest"/>
+        <method signature="LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@7139992f]" name="testLogout" class="com.qaframework.tests.LoginTest"/>
+        <method signature="UserApiTest.testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testCreatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testDeletePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetPosts" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetUsers" class="com.qaframework.api.UserApiTest"/>
+      </group> <!-- smoke -->
+      <group name="api">
+        <method signature="UserApiTest.testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testCreatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testDeletePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testGetPosts" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" name="testGetUsers" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetPostsByUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetSinglePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testGetSingleUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testPatchPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" name="testUpdatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testCreatePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testDeletePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetNonExistentPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetPosts" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetPostsByUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetSinglePost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetSingleUser" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testGetUsers" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testPatchPost" class="com.qaframework.api.UserApiTest"/>
+        <method signature="UserApiTest.testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" name="testUpdatePost" class="com.qaframework.api.UserApiTest"/>
+      </group> <!-- api -->
+    </groups>
+    <test started-at="2026-05-22T11:40:20 IST" name="Smoke Tests" finished-at="2026-05-22T11:41:19 IST" duration-ms="59634">
+      <class name="com.qaframework.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:40:20 IST" name="setUp" finished-at="2026-05-22T11:40:52 IST" duration-ms="32462" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testValidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:40:52 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2026-05-22T11:41:00 IST" duration-ms="7891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:41:00 IST" name="tearDown" finished-at="2026-05-22T11:41:01 IST" duration-ms="318" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@45d84a20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:41:01 IST" name="setUp" finished-at="2026-05-22T11:41:07 IST" duration-ms="6118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testLogout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:41:07 IST" name="testLogout" description="Verify user can log out successfully" finished-at="2026-05-22T11:41:15 IST" duration-ms="8252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@45d84a20]" started-at="2026-05-22T11:41:15 IST" name="tearDown" finished-at="2026-05-22T11:41:15 IST" duration-ms="251" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLogout status=SUCCESS method=LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@45d84a20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qaframework.tests.LoginTest -->
+      <class name="com.qaframework.api.UserApiTest">
+        <test-method signature="testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" started-at="2026-05-22T11:41:15 IST" name="testCreatePost" description="POST /posts - create" finished-at="2026-05-22T11:41:18 IST" duration-ms="2992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePost -->
+        <test-method signature="testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" started-at="2026-05-22T11:41:18 IST" name="testDeletePost" description="DELETE /posts/1" finished-at="2026-05-22T11:41:19 IST" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePost -->
+        <test-method signature="testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" started-at="2026-05-22T11:41:19 IST" name="testGetPosts" description="GET /posts" finished-at="2026-05-22T11:41:19 IST" duration-ms="412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPosts -->
+        <test-method signature="testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@66982506]" started-at="2026-05-22T11:41:19 IST" name="testGetUsers" description="GET /users" finished-at="2026-05-22T11:41:19 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsers -->
+      </class> <!-- com.qaframework.api.UserApiTest -->
+    </test> <!-- Smoke Tests -->
+    <test started-at="2026-05-22T11:41:20 IST" name="Regression Tests" finished-at="2026-05-22T11:43:12 IST" duration-ms="112166">
+      <class name="com.qaframework.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:20 IST" name="setUp" finished-at="2026-05-22T11:41:25 IST" duration-ms="5686" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testValidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:25 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2026-05-22T11:41:37 IST" duration-ms="12277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:37 IST" name="tearDown" finished-at="2026-05-22T11:41:38 IST" duration-ms="172" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:1, instance:com.qaframework.tests.LoginTest@7139992f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:38 IST" name="setUp" finished-at="2026-05-22T11:41:44 IST" duration-ms="6490" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testInvalidCredentials()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials()[pri:2, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:44 IST" name="testInvalidCredentials" description="Verify error message with invalid credentials" finished-at="2026-05-22T11:41:50 IST" duration-ms="6196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:50 IST" name="tearDown" finished-at="2026-05-22T11:41:51 IST" duration-ms="1068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=LoginTest.testInvalidCredentials()[pri:2, instance:com.qaframework.tests.LoginTest@7139992f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:41:51 IST" name="setUp" finished-at="2026-05-22T11:42:08 IST" duration-ms="16433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testEmptyCredentials()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials()[pri:3, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:08 IST" name="testEmptyCredentials" description="Verify error when both fields are left empty" finished-at="2026-05-22T11:42:12 IST" duration-ms="3885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:12 IST" name="tearDown" finished-at="2026-05-22T11:42:13 IST" duration-ms="1089" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCredentials status=SUCCESS method=LoginTest.testEmptyCredentials()[pri:3, instance:com.qaframework.tests.LoginTest@7139992f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:13 IST" name="setUp" finished-at="2026-05-22T11:42:40 IST" duration-ms="27451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testWrongPassword()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testWrongPassword()[pri:4, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:40 IST" name="testWrongPassword" description="Verify valid username but wrong password is rejected" finished-at="2026-05-22T11:42:48 IST" duration-ms="7312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWrongPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:48 IST" name="tearDown" finished-at="2026-05-22T11:42:49 IST" duration-ms="989" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testWrongPassword status=SUCCESS method=LoginTest.testWrongPassword()[pri:4, instance:com.qaframework.tests.LoginTest@7139992f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:49 IST" name="setUp" finished-at="2026-05-22T11:42:55 IST" duration-ms="6844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.LoginTest.testLogout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:42:55 IST" name="testLogout" description="Verify user can log out successfully" finished-at="2026-05-22T11:43:06 IST" duration-ms="10838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.LoginTest@7139992f]" started-at="2026-05-22T11:43:06 IST" name="tearDown" finished-at="2026-05-22T11:43:08 IST" duration-ms="1732" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLogout status=SUCCESS method=LoginTest.testLogout()[pri:5, instance:com.qaframework.tests.LoginTest@7139992f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qaframework.tests.LoginTest -->
+      <class name="com.qaframework.api.UserApiTest">
+        <test-method signature="testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:08 IST" name="testGetNonExistentPost" description="GET /posts/9999 - not found" finished-at="2026-05-22T11:43:08 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetNonExistentPost -->
+        <test-method signature="testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:08 IST" name="testGetPostsByUser" description="GET /posts?userId=1 - filter" finished-at="2026-05-22T11:43:09 IST" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostsByUser -->
+        <test-method signature="testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:09 IST" name="testGetSinglePost" description="GET /posts/1" finished-at="2026-05-22T11:43:09 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSinglePost -->
+        <test-method signature="testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:09 IST" name="testGetSingleUser" description="GET /users/1" finished-at="2026-05-22T11:43:09 IST" duration-ms="355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUser -->
+        <test-method signature="testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:09 IST" name="testPatchPost" description="PATCH /posts/1 - partial update" finished-at="2026-05-22T11:43:11 IST" duration-ms="1068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPatchPost -->
+        <test-method signature="testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@69504ae9]" started-at="2026-05-22T11:43:11 IST" name="testUpdatePost" description="PUT /posts/1 - full update" finished-at="2026-05-22T11:43:12 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePost -->
+      </class> <!-- com.qaframework.api.UserApiTest -->
+    </test> <!-- Regression Tests -->
+    <test started-at="2026-05-22T11:43:12 IST" name="Data Driven Tests" finished-at="2026-05-22T11:46:25 IST" duration-ms="193615">
+      <class name="com.qaframework.tests.DataDrivenLoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:12 IST" name="setUp" finished-at="2026-05-22T11:43:23 IST" duration-ms="10530" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:23 IST" name="testLoginWithExcelData" description="Data-Driven login test - Excel data" data-provider="loginDataExcel" finished-at="2026-05-22T11:43:30 IST" duration-ms="7337" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[success]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithExcelData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:30 IST" name="tearDown" finished-at="2026-05-22T11:43:30 IST" duration-ms="149" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithExcelData status=SUCCESS method=DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:30 IST" name="setUp" finished-at="2026-05-22T11:43:38 IST" duration-ms="8088" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:38 IST" name="testLoginWithExcelData" description="Data-Driven login test - Excel data" data-provider="loginDataExcel" finished-at="2026-05-22T11:43:44 IST" duration-ms="5937" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong_pass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithExcelData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:44 IST" name="tearDown" finished-at="2026-05-22T11:43:45 IST" duration-ms="176" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithExcelData status=SUCCESS method=DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:43:45 IST" name="setUp" finished-at="2026-05-22T11:44:18 IST" duration-ms="33068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:18 IST" name="testLoginWithExcelData" description="Data-Driven login test - Excel data" data-provider="loginDataExcel" finished-at="2026-05-22T11:44:23 IST" duration-ms="5772" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithExcelData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:23 IST" name="tearDown" finished-at="2026-05-22T11:44:24 IST" duration-ms="164" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithExcelData status=SUCCESS method=DataDrivenLoginTest.testLoginWithExcelData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:24 IST" name="setUp" finished-at="2026-05-22T11:44:39 IST" duration-ms="15156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:39 IST" name="testLoginWithInlineData" description="Data-Driven login test - inline data" data-provider="loginDataInline" finished-at="2026-05-22T11:44:43 IST" duration-ms="4596" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[success]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithInlineData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:43 IST" name="tearDown" finished-at="2026-05-22T11:44:44 IST" duration-ms="379" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithInlineData status=SUCCESS method=DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:44:44 IST" name="setUp" finished-at="2026-05-22T11:45:15 IST" duration-ms="31512" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:15 IST" name="testLoginWithInlineData" description="Data-Driven login test - inline data" data-provider="loginDataInline" finished-at="2026-05-22T11:45:26 IST" duration-ms="10775" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong_pass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithInlineData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:26 IST" name="tearDown" finished-at="2026-05-22T11:45:26 IST" duration-ms="191" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithInlineData status=SUCCESS method=DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:26 IST" name="setUp" finished-at="2026-05-22T11:45:38 IST" duration-ms="11528" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:38 IST" name="testLoginWithInlineData" description="Data-Driven login test - inline data" data-provider="loginDataInline" finished-at="2026-05-22T11:45:42 IST" duration-ms="3808" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithInlineData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:42 IST" name="tearDown" finished-at="2026-05-22T11:45:43 IST" duration-ms="1021" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithInlineData status=SUCCESS method=DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:45:43 IST" name="setUp" finished-at="2026-05-22T11:46:13 IST" duration-ms="30910" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qaframework.tests.DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:46:13 IST" name="testLoginWithInlineData" description="Data-Driven login test - inline data" data-provider="loginDataInline" finished-at="2026-05-22T11:46:25 IST" duration-ms="11680" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithInlineData -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:46:25 IST" name="tearDown" finished-at="2026-05-22T11:46:25 IST" duration-ms="188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithInlineData status=SUCCESS method=DataDrivenLoginTest.testLoginWithInlineData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qaframework.tests.DataDrivenLoginTest -->
+    </test> <!-- Data Driven Tests -->
+    <test started-at="2026-05-22T11:46:25 IST" name="API Tests" finished-at="2026-05-22T11:46:31 IST" duration-ms="5646">
+      <class name="com.qaframework.tests.DataDrivenLoginTest">
+        <test-method is-config="true" signature="setUpReport()[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:40:20 IST" name="setUpReport" finished-at="2026-05-22T11:40:20 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpReport -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.qaframework.tests.DataDrivenLoginTest@2254127a]" started-at="2026-05-22T11:46:31 IST" name="flushReport" finished-at="2026-05-22T11:46:31 IST" duration-ms="506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- com.qaframework.tests.DataDrivenLoginTest -->
+      <class name="com.qaframework.api.UserApiTest">
+        <test-method signature="testCreatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:25 IST" name="testCreatePost" description="POST /posts - create" finished-at="2026-05-22T11:46:26 IST" duration-ms="979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePost -->
+        <test-method signature="testDeletePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:26 IST" name="testDeletePost" description="DELETE /posts/1" finished-at="2026-05-22T11:46:27 IST" duration-ms="963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePost -->
+        <test-method signature="testGetNonExistentPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:27 IST" name="testGetNonExistentPost" description="GET /posts/9999 - not found" finished-at="2026-05-22T11:46:28 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetNonExistentPost -->
+        <test-method signature="testGetPosts()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:28 IST" name="testGetPosts" description="GET /posts" finished-at="2026-05-22T11:46:28 IST" duration-ms="375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPosts -->
+        <test-method signature="testGetPostsByUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:28 IST" name="testGetPostsByUser" description="GET /posts?userId=1 - filter" finished-at="2026-05-22T11:46:28 IST" duration-ms="404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostsByUser -->
+        <test-method signature="testGetSinglePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:28 IST" name="testGetSinglePost" description="GET /posts/1" finished-at="2026-05-22T11:46:29 IST" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSinglePost -->
+        <test-method signature="testGetSingleUser()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:29 IST" name="testGetSingleUser" description="GET /users/1" finished-at="2026-05-22T11:46:29 IST" duration-ms="374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUser -->
+        <test-method signature="testGetUsers()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:29 IST" name="testGetUsers" description="GET /users" finished-at="2026-05-22T11:46:29 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsers -->
+        <test-method signature="testPatchPost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:29 IST" name="testPatchPost" description="PATCH /posts/1 - partial update" finished-at="2026-05-22T11:46:30 IST" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPatchPost -->
+        <test-method signature="testUpdatePost()[pri:0, instance:com.qaframework.api.UserApiTest@f68f0dc]" started-at="2026-05-22T11:46:30 IST" name="testUpdatePost" description="PUT /posts/1 - full update" finished-at="2026-05-22T11:46:31 IST" duration-ms="935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePost -->
+      </class> <!-- com.qaframework.api.UserApiTest -->
+    </test> <!-- API Tests -->
+  </suite> <!-- QA Automation Suite — Lalitha Devi -->
+</testng-results>
